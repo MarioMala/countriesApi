@@ -1,0 +1,139 @@
+/** @format */
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+:root {
+	--main-font: 'Barlow Condensed';
+	--main-color: #eaece7;
+	--font-color: #0d048d;
+}
+
+body {
+	display: flex;
+	justify-content: center;
+	background-color: var(--main-color);
+	font-family: var(--main-font);
+	color: var(--font-color);
+}
+
+.container {
+	width: 1600px;
+	display: flex;
+	flex-direction: column;
+}
+
+.header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	min-height: 5rem;
+	margin: 1rem;
+	box-shadow: 0 2px 2px -1px rgba(5, 5, 5, 0.75);
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	width: 50%;
+	height: 100%;
+	padding-left: 2rem;
+}
+
+.mode {
+	display: flex;
+	justify-content: flex-end;
+	align-items: center;
+	width: 50%;
+}
+
+.mode img {
+	width: 3%;
+}
+
+.mode span {
+	padding-left: 0.5rem;
+	padding-right: 2rem;
+	font-size: 1.2rem;
+	font-weight: bold;
+}
+
+.search-box {
+	display: flex;
+	margin: 1rem;
+	justify-content: space-between;
+	align-items: center;
+	height: 5vh;
+}
+
+.input-text {
+	width: 30%;
+	height: 80%;
+	font-size: 1rem;
+	padding-left: 0.5rem;
+	border: none;
+	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
+	border-radius: 5px;
+	outline: none;
+}
+
+.input-text:focus {
+	border: 2px solid var(--font-color);
+}
+
+.select-region {
+	width: 20%;
+	height: 80%;
+	font-size: 1rem;
+	border: none;
+	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
+	outline: none;
+	border-radius: 5px;
+}
+
+.select-region:focus {
+	border: 2px solid var(--font-color);
+}
+
+.countries {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	margin: 1rem;
+	gap: 1rem;
+}
+
+.flag-box {
+	display: flex;
+	min-width: 15rem;
+	justify-content: center;
+	flex-direction: column;
+}
+
+.img-box img {
+	width: 100%;
+	min-height: 16rem;
+}
+
+.text-box {
+	margin-top: 0.7rem;
+}
+
+.text-box li span {
+	font-weight: bold;
+	margin-right: 0.3rem;
+}
+
+.fn-box {
+	width: 100%;
+	display: block;
+}
+
+.fn-box span {
+	font-size: 1.2rem;
+	font-weight: bold;
+}
+
+
