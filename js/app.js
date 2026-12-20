@@ -18,3 +18,22 @@ countries.map(country => {
 
 	createElemetCoutries(flagsBoxElement, createBoxCoutry, nazwa, population, region, capital, flag, alt);
 });
+
+selectElement.addEventListener('change', e => {
+	const selectedCountries = countries.filter(
+		country => country.region.toLowerCase() === e.target.value.toLowerCase(),
+	);
+
+	flagsBoxElement.innerHTML = '';
+
+	selectedCountries.map(country => {
+		const nazwa = country.names.common;
+		const population = country.population;
+		const region = country.region;
+		const capital = country.capitals?.[0]?.name ?? 'Brak stolicy';
+		const flag = country.flag.url_png;
+		const alt = country.flag.description;
+
+		createElemetCoutries(flagsBoxElement, createBoxCoutry, nazwa, population, region, capital, flag, alt);
+	});
+});

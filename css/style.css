@@ -64,6 +64,7 @@ body {
 .search-box {
 	display: flex;
 	margin: 1rem;
+	margin-bottom: 3rem;
 	justify-content: space-between;
 	align-items: center;
 	height: 5vh;
@@ -71,7 +72,7 @@ body {
 
 .input-text {
 	width: 30%;
-	height: 80%;
+	height: 100%;
 	font-size: 1rem;
 	padding-left: 0.5rem;
 	border: none;
@@ -86,7 +87,7 @@ body {
 
 .select-region {
 	width: 20%;
-	height: 80%;
+	height: 100%;
 	font-size: 1rem;
 	border: none;
 	box-shadow: 2px 2px 5px 0px rgba(5, 5, 5, 0.75);
